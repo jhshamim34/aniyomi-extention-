@@ -1,0 +1,6 @@
+{
+  "name": "Anime Extensions",
+  "description": "Aniyomi anime extensions repository",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
